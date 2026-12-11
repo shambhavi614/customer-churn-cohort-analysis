@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Temporary database files
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Temporary files
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
